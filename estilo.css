@@ -1,0 +1,68 @@
+/* Reproduz o tema "Simples" do Blogger como configurado no blog original. */
+body { margin: 0; background: #6ea1bb; color: #666; font: 16px/1.4 Calibri, Carlito, sans-serif; }
+a { color: #2288bb; text-decoration: none; }
+a:visited { color: #888; }
+a:hover { color: #33aaff; text-decoration: underline; }
+img { border: 0; }
+.folha { box-sizing: border-box; width: 860px; margin: 0 auto; padding: 10px 40px; background: #fff; }
+
+header { padding-bottom: 25px; }
+header p { margin: 9px 0 0; padding: 0 2px; color: #999; font-size: 18px; }
+.banner { display: block; overflow: hidden; }
+.banner img { display: block; max-width: none; }
+
+.colunas { display: flex; padding: 35px 0 65px; }
+main { box-sizing: border-box; flex: none; width: 520px; padding: 0 16px; }
+aside { box-sizing: border-box; flex: none; width: 260px; padding: 0 30px; }
+
+article { margin-bottom: 45px; }
+.data { margin: 0; font: bold 11px/12px Arial, Tahoma, Helvetica, FreeSans, sans-serif; }
+.data time { padding: .4em; background: #6ea1bb; color: #fff; letter-spacing: 3px; }
+h3 { margin: .75em 0 0; font: 22px "Trebuchet MS", Trebuchet, Verdana, sans-serif; }
+.texto { margin-top: 21.6px; font-size: 110%; line-height: 1.4; position: relative; overflow-wrap: break-word; }
+.texto::after { content: ""; display: block; clear: both; }
+.texto img { box-sizing: border-box; padding: 5px; background: #fff; border: 1px solid #eee; box-shadow: 1px 1px 5px rgba(0, 0, 0, .1); max-width: 100%; height: auto; }
+.texto img { box-sizing: content-box; max-width: calc(100% - 12px); }
+.video { text-align: center; }
+video { max-width: 100%; }
+.rodape { margin: 20px -2px 0; padding: 5px 10px; background: #eee; border-bottom: 1px solid #666; font-size: 90%; line-height: 1.6; }
+
+.passar { margin: 61px 0 16px; text-align: center; background: url(tema/paging_dot.png) repeat-x top center; }
+.passar a { padding: 5px; background: #fff; }
+.antigas { float: left; }
+.recentes { float: right; }
+.aviso { margin: 0 24px 16px; padding: 5px; background: #eee; border: 1px solid #ccc; text-align: center; }
+
+aside section { margin-bottom: 30px; }
+aside h2 { margin: 0 0 1em; font: bold 14px Georgia, Utopia, "Palatino Linotype", Palatino, serif; color: #bb5421; }
+.perfil { float: left; margin: 0 12px 8px 0; padding: 2px; background: #fff; border: 1px solid #eee; box-shadow: 1px 1px 5px rgba(0, 0, 0, .1); }
+aside p { margin: 8px 0; }
+.nome { margin: 0; font-weight: bold; }
+.nome a { padding-left: 20px; background: url(tema/logo-16.png) no-repeat left top; }
+.historia { line-height: 1.2; }
+.historia summary { display: block; padding: 4px 0; cursor: pointer; }
+.historia summary::before { content: "\25BA"; display: inline-block; width: 25px; color: #ff8832; font-family: Arial, sans-serif; }
+.historia details[open] > summary::before { content: "\25BC"; }
+.ano[open] { padding-bottom: 8px; }
+.mes { padding-left: 20px; }
+.mes summary { padding: 4px 0 8px; }
+.mes ul { margin: 0; padding: 0 0 4px 21px; list-style: none; }
+.mes li { padding: 0 0 12px; }
+
+footer { padding: 60px 30px 30px; border-top: 1px dashed #bbb; text-align: center; }
+.tags { columns: 2; padding: 0; list-style: none; }
+
+/* O original tinha largura fixa; em telas estreitas a lateral passa para baixo. */
+@media (max-width: 859px) {
+  .folha { width: auto; padding: 10px 16px; }
+  .banner img { width: 100%; height: auto; }
+  .colunas { display: block; padding-top: 10px; }
+  main, aside { width: auto; padding: 0; }
+  aside { margin-top: 48px; }
+  .historia summary, .mes li { padding: 8px 0; }
+}
+@media (max-width: 520px) {
+  .texto a[style*="float"] { float: none !important; display: block; margin: 0 0 1em !important; text-align: center; }
+  .texto a[style*="margin"] { margin-left: 0 !important; margin-right: 0 !important; }
+  .data time { letter-spacing: 1px; }
+}
